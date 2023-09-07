@@ -1,3 +1,5 @@
 - [Home](Home)
 - [Overview](Overview)
 - [User Guide](UserGuide)
+- [Extensions](Extensions)
+   - [Custom Extension Parser](CustomExtensionParser)
