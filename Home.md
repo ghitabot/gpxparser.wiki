@@ -1,0 +1,2 @@
+# Welcome to GPXParser project home
+GPXParser is a Java library for handling [GPX format files](http://www.topografix.com/gpx.asp). It is LGPL licenced, so you can use it without constraints in your projects.
